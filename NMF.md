@@ -64,3 +64,4 @@ It learns latent structure from data without labels. This is true for all Matrix
 - https://arxiv.org/pdf/1401.5226
 - https://medium.com/@quindaly/step-by-step-nmf-example-in-python-9974e38dc9f9
 - https://en.wikipedia.org/wiki/Frobenius_inner_product
+- https://en.wikipedia.org/wiki/Trace_(linear_algebra)
