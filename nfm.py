@@ -10,18 +10,16 @@ Key points documented for report inclusion:
 2. Initialization:
    - W and H are initialized randomly (uniform in [0,1)).
    - A fixed random seed ensures reproducible results.
-3. Update Rules (Lee & Seung, 2001):
+3. Update Rules:
        H <- H * (Wᵀ V) / (Wᵀ W H + ε)
        W <- W * (V Hᵀ) / (W H Hᵀ + ε)
    - ε is a tiny constant (1e-10) preventing division by zero.
-   - These updates maintain non-negativity provided W, H ≥ 0 initially.
 4. Masked Error:
    - Standard Frobenius error: ||V - W H||_F.
    - Masked: compute only over known (non-zero) entries of V.
      Implemented by elementwise multiplying the residual with a binary mask.
 5. Stopping Criterion:
-   - Here we keep a fixed max_iter for simplicity; an improvement-based early
-     stopping (tolerance + patience) could be added for efficiency.
+   - Here we keep a fixed max_iter for simplicity
 6. Reporting:
    - Every 5 iterations we print W, H, and the masked error for monitoring.
 """
