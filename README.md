@@ -1,0 +1,4 @@
+- `nfm.py` finds H & W for a given A
+- `update_h.py` does 1 iteration of updating H
+- `update_w.py` does 1 iteration of updating W
+- `graph_errors.py` creates a graph of the error for each iteration of the algorithm in `nfm.py`
